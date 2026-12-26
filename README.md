@@ -8,10 +8,8 @@ When focus moves to a window on a different screen, DockFollow briefly moves the
 
 ### Manual
 
-1. Download [`DockFollow.spoon.zip`](https://github.com/theaielwaste/DockFollow.spoon) from this repository, or clone it.
-2. Unzip it if needed, then double-click `DockFollow.spoon`. Hammerspoon installs it in `~/.hammerspoon/Spoons/`.
-
-You can also copy the `DockFollow.spoon` directory into `~/.hammerspoon/Spoons/`.
+1. Clone this repository, or copy the `DockFollow.spoon` directory.
+2. Put `DockFollow.spoon` in `~/.hammerspoon/Spoons/`, or double-click the directory if it is packaged as a Spoon.
 
 ### SpoonInstall
 
