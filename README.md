@@ -38,16 +38,10 @@ Call `spoon.DockFollow:stop()` to stop watching focus changes.
 
 ## Configuration
 
-| Variable | Default | Meaning |
-| --- | --- | --- |
-| `moveDelay` | `0.15` | Seconds to wait at the bottom edge before pushing the pointer 1px further down. |
-| `restoreDelay` | `0.05` | Seconds to wait after that push before restoring the original mouse position. |
-
 ```lua
-hs.loadSpoon("DockFollow")
-spoon.DockFollow.moveDelay = 0.15
-spoon.DockFollow.restoreDelay = 0.05
-spoon.DockFollow:start()
+spoon.DockFollow.maxPushDuration = 0.8     -- max seconds to pulse downward at the bottom edge
+spoon.DockFollow.pushInterval = 0.04       -- seconds between downward mouseMoved pulses
+spoon.DockFollow.dockHeightThreshold = 60  -- vertical inset (points) used to detect Dock presence
 ```
 
 ## License
